@@ -1,10 +1,9 @@
-brew "colima", restart_service: :changed
+brew "colima"
 brew "coreutils"
 brew "fish"
 brew "helix"
 brew "mise"
 brew "pkgx"
-brew "tailscale", restart_service: :changed
 brew "trash", link: true
 cask "1password-cli"
 cask "appcleaner"
