@@ -45,7 +45,7 @@ abbr -a g lazygit
 abbr -a d lazydocker
 
 abbr -a l eza -l
-abbr -a ll eza -TlL 2
+abbr -a ll eza -TlL 4
 abbr -a la eza -la
 
 # integrations
