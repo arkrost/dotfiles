@@ -48,6 +48,8 @@ abbr -a l eza -l
 abbr -a ll eza -TlL 4
 abbr -a la eza -la
 
+abbr -a mgr mg -r
+
 # integrations
 starship init fish | source
 zoxide init fish | source
