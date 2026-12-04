@@ -43,11 +43,8 @@ $env.MISE_MINIMUM_RELEASE_AGE = '0s'
 
 $env.config.abbreviations = {
   c: 'clear'
-  '..': 'cd ..'
   e: 'hx'
-  nv: 'nvim'
   g: 'lazygit'
-  d: 'lazydocker'
   l: 'eza -l'
   ll: 'eza -TlL 4'
   la: 'eza -la'
