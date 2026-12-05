@@ -1,4 +1,5 @@
 [tools]
+bun = "latest"
 "cargo:kmp-lsp" = "latest"
 claude = "latest"
 codex = "latest"
