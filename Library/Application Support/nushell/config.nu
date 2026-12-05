@@ -22,9 +22,38 @@ $env.config.color_config.shape_external_resolved = 'default'
 $env.config.color_config.shape_custom = 'default'
 $env.config.color_config.shape_externalarg = 'default'
 $env.config.color_config.shape_flag = 'default'
+$env.config.color_config.shape_int = 'purple'
 $env.config.color_config.shape_string = 'default'
 $env.config.color_config.shape_operator = 'green'
 $env.config.color_config.shape_pipe = 'green'
+$env.config.color_config = ($env.config.color_config | merge {
+  row_index: 'green'
+  header: 'green'
+  closure: 'green'
+  glob: 'cyan'
+  semver: 'cyan'
+  'semver-range': 'cyan'
+  binary_printable: 'cyan'
+  binary_non_ascii: 'yellow'
+  binary_whitespace: 'green'
+  binary_ascii_other: 'purple'
+  shape_string_interpolation: 'cyan'
+  shape_list: 'cyan'
+  shape_globpattern: 'cyan'
+  shape_glob_interpolation: 'cyan'
+  shape_binary: 'purple'
+  shape_keyword: 'cyan'
+  shape_float: 'purple'
+  shape_signature: 'green'
+  shape_range: 'yellow'
+  shape_table: 'blue'
+  shape_garbage: {fg: 'default', bg: 'red'}
+  shape_closure: 'green'
+  shape_redirection: 'purple'
+  shape_block: 'blue'
+  shape_datetime: 'cyan'
+  shape_record: 'cyan'
+})
 $env.config.keybindings ++= [{
   name: nu_history_menu
   modifier: alt
@@ -39,6 +68,7 @@ $env.FZF_DEFAULT_OPTS = "--cycle --layout=reverse --no-bold
     --color fg:7,bg:-1,hl:4,fg+:11,bg+:0,hl+:4
     --color pointer:1,spinner:2,marker:3,prompt:4,info:5"
 $env.BAT_THEME = 'base16'
+$env.LS_COLORS = 'di=94:ex=32:ln=95'
 $env.MISE_MINIMUM_RELEASE_AGE = '0s'
 
 $env.config.abbreviations = {
