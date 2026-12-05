@@ -103,11 +103,14 @@ def --env arost_env [name: string] {
 
 # Generate integrations before Nushell loads the autoload directory.
 let autoload_dir = ($nu.user-autoload-dirs | first)
+^rm -rf -- $autoload_dir
 mkdir $autoload_dir
 
 ^starship init nu | save -f ($autoload_dir | path join 'starship.nu')
 ^zoxide init nushell | save -f ($autoload_dir | path join 'zoxide.nu')
 ^atuin init nu --disable-up-arrow | save -f ($autoload_dir | path join 'atuin.nu')
+^jj util completion nushell | save -f ($autoload_dir | path join 'jj.nu')
 
-^mise activate nu | save -f ($nu.default-config-dir | path join 'mise.nu')
-'use ../mise.nu' | save -f ($autoload_dir | path join 'mise.nu')
+mkdir ($autoload_dir | path join 'modules')
+^mise activate nu | save -f ($autoload_dir | path join 'modules/mise.nu')
+'use modules/mise.nu' | save -f ($autoload_dir | path join 'mise.nu')
