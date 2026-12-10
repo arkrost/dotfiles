@@ -1,3 +1,91 @@
-inherits = 'kanagawa'
+## User interface
+"ui.selection" = { fg = "default", bg = "selection" }
+"ui.selection.primary" = { fg = "default", bg = "selection" }
+"ui.background" = { fg = "default", bg = "default" }
 
-'ui.background' = { bg = 'default' }
+"ui.linenr" = { fg = "gray" }
+"ui.linenr.selected" = { fg = "yellow", modifiers = ["bold"] }
+"ui.gutter" = { bg = "default" }
+
+"ui.virtual" = "gray"
+"ui.virtual.ruler" = { bg = "highlight" }
+"ui.virtual.inlay-hint" = "gray"
+"ui.virtual.jump-label" = { fg = "light-red", modifiers = ["bold"] }
+
+"ui.statusline" = { fg = "gray", bg = "default" }
+"ui.statusline.inactive" = { fg = "gray", bg = "default" }
+"ui.statusline.normal" = { fg = "gray", bg = "default", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "green", bg = "default", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "magenta", bg = "default", modifiers = ["bold"] }
+
+"ui.bufferline" = { fg = "gray", bg = "default" }
+"ui.bufferline.active" = { fg = "gray", bg = "default" }
+"ui.bufferline.background" = { bg = "default" }
+
+"ui.popup" = { fg = "default", bg = "default" }
+"ui.window" = { fg = "gray" }
+"ui.help" = { fg = "default", bg = "default" }
+"ui.text" = "default"
+"ui.text.focus" = { fg = "default", bg = "selection" }
+
+"ui.cursor" = { fg = "default", bg = "cyan" }
+"ui.cursor.primary" = { fg = "default", bg = "yellow" }
+"ui.cursor.insert" = { fg = "default", bg = "default", modifiers = ["reversed"] }
+"ui.cursor.primary.insert" = { fg = "default", bg = "default", modifiers = ["reversed"] }
+"ui.cursor.match" = { fg = "light-red", modifiers = ["bold"] }
+"ui.highlight" = { fg = "default", bg = "selection" }
+"ui.menu" = { fg = "gray", bg = "default" }
+"ui.menu.selected" = { fg = "default", bg = "selection" }
+"ui.menu.scroll" = { fg = "gray", bg = "default" }
+
+"ui.cursorline.primary" = { bg = "highlight" }
+"ui.cursorcolumn.primary" = { bg = "highlight" }
+
+"ui.debug.breakpoint" = "red"
+"ui.debug.active" = "light-red"
+
+"diagnostic.error" = { underline = { color = "red", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "yellow", style = "curl" } }
+"diagnostic.info" = { underline = { color = "blue", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "cyan", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+error = "red"
+warning = "yellow"
+info = "blue"
+hint = "cyan"
+
+## Diff
+"diff.plus" = "green"
+"diff.minus" = "red"
+"diff.delta" = "yellow"
+
+## Syntax highlighting
+"attribute" = "cyan"
+"declaration" = "blue"
+"constant.builtin" = "magenta"
+"constant.numeric" = "light-magenta"
+"string" = "green"
+"comment" = "yellow"
+"keyword" = { fg = "magenta", modifiers = ["italic"] }
+
+## Markup modifiers
+"markup.heading" = { fg = "light-blue", modifiers = ["bold"] }
+"markup.heading.marker" = "light-blue"
+"markup.heading.1" = { fg = "light-yellow", modifiers = ["bold"] }
+"markup.heading.2" = { fg = "blue", modifiers = ["bold"] }
+"markup.heading.3" = { fg = "cyan", modifiers = ["bold"] }
+"markup.list" = "light-magenta"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.text" = { fg = "light-blue" }
+"markup.link.url" = { fg = "light-blue" }
+"markup.link.label" = "light-yellow"
+"markup.quote" = "light-blue"
+"markup.raw" = "green"
+
+[palette]
+selection = "#2D4F67"
+highlight = "#363646"

@@ -1,0 +1,59 @@
+add-highlighter -override global/line-numbers number-lines -separator ' ' -min-digits 3 -hlcursor
+add-highlighter -override global/matching-char show-matching
+
+set-face global LineNumbers bright-black
+set-face global LineNumberCursor yellow+b
+
+set-face global Selection default,rgb:2D4F67
+set-face global PrimarySelection @Selection
+set-face global SecondarySelection @Selection
+set-face global PrimaryCursor default,yellow
+set-face global PrimaryCursorEol @PrimaryCursor
+set-face global SecondaryCursor default,cyan
+set-face global SecondaryCursorEol @SecondaryCursor
+set-face global MatchingChar bright-red+b
+
+set-face global MenuForeground @Selection
+set-face global MenuBackground bright-black,default
+set-face global MenuInfo @MenuBackground
+set-face global Information default,default
+set-face global InlineInformation @Information
+
+set-option global modelinefmt '{{mode_info}} %val{bufname} {{context_info}} %val{cursor_line}:%val{cursor_char_column}'
+set-face global StatusLine bright-black,default
+set-face global StatusLineMode magenta+b@StatusLine
+set-face global StatusLineInfo @StatusLine
+set-face global StatusLineValue @StatusLine
+
+set-face global Error red,default
+set-face global DiagnosticError red
+set-face global DiagnosticWarning yellow
+
+remove-hooks global insert-cursor
+hook -group insert-cursor global ModeChange .*:.*:insert %{
+    set-face window PrimaryCursor bright-green,default+r@Default
+    set-face window PrimaryCursorEol @PrimaryCursor
+    set-face window StatusLineMode green+b@StatusLine
+}
+hook -group insert-cursor global ModeChange .*:insert:.* %{
+    unset-face window PrimaryCursor
+    unset-face window PrimaryCursorEol
+    unset-face window StatusLineMode
+}
+
+remove-hooks global insert-completion-tab
+hook -group insert-completion-tab global InsertCompletionShow .* %{
+    map window insert <tab> <c-n>
+    map window insert <s-tab> <c-p>
+    hook -once -always window InsertCompletionHide .* %{
+        unmap window insert <tab> <c-n>
+        unmap window insert <s-tab> <c-p>
+    }
+}
+
+map global normal <a-b> 'b;'
+map global normal <a-f> 'w;l'
+map global insert <a-b> '<a-;>b'
+map global insert <a-f> '<a-;>w'
+
+map global insert <a-backspace> '<a-;>b<a-;>d'

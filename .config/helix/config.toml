@@ -1,6 +1,7 @@
 theme = 'mytheme'
 
 [editor]
+color-modes = true
 mouse = false
 text-width = 100
 rulers = [] # hide rulers for now https://github.com/helix-editor/helix/issues/13161
